@@ -1,12 +1,12 @@
 <ul>
-  <li>Top level page
+  <li><b>Home</b>
     <ul>
-      <li> <a href="home">Sub-page</a></li>
-      <li>Sub-page two</li>
+      <li><a href="home">Home page</a></li>
+      <li><a href="home">Home page</a></li>
     </ul>
   </li>
-  <li>Second level
+  <li><b>Second level</b>
     <ul>
-      <li>Sub-page1</li>
+      <li><a href="home">Home page</a></li>
     </ul>
 </ul>
